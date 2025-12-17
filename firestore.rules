@@ -1,0 +1,79 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Users collection - users can read/write their own data
+    match /users/{userId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+      allow read: if request.auth != null; // Allow reading other users for messaging
+    }
+    
+    // Portfolio collection - users can manage their own portfolio
+    match /portfolio/{portfolioId} {
+      allow read, write: if request.auth != null && 
+        resource.data.userId == request.auth.uid;
+      allow create: if request.auth != null && 
+        request.resource.data.userId == request.auth.uid;
+    }
+    
+    // Castings collection - authenticated users can read and write (temporary for testing)
+    match /castings/{castingId} {
+      allow read, write, create, update, delete: if request.auth != null;
+    }
+    
+    // Casting Applications - users can read/write their own applications
+    match /castingApplications/{applicationId} {
+      allow read, write: if request.auth != null && 
+        resource.data.modelId == request.auth.uid;
+      allow create: if request.auth != null && 
+        request.resource.data.modelId == request.auth.uid;
+      allow read: if request.auth != null && 
+        isAdminSafe(request.auth.uid); // Admins can read all applications
+    }
+    
+    // Trainings collection - authenticated users can read, admins can write
+    match /trainings/{trainingId} {
+      allow read: if request.auth != null;
+      allow write: if request.auth != null && 
+        isAdminSafe(request.auth.uid);
+    }
+    
+    // Training Enrollments - users can manage their own enrollments
+    match /trainingEnrollments/{enrollmentId} {
+      allow read, write: if request.auth != null && 
+        resource.data.modelId == request.auth.uid;
+      allow create: if request.auth != null && 
+        request.resource.data.modelId == request.auth.uid;
+      allow read: if request.auth != null && 
+        isAdminSafe(request.auth.uid); // Admins can read all enrollments
+    }
+    
+    // Messages collection - allow all authenticated users for debugging
+    match /messages/{messageId} {
+      allow read, write, create, update, delete: if request.auth != null;
+    }
+    
+    // Conversations collection - allow all authenticated users for debugging
+    match /conversations/{conversationId} {
+      allow read, write, create, update, delete: if request.auth != null;
+    }
+    
+    // Helper function to check if user is admin
+    function isAdmin(userId) {
+      return exists(/databases/$(database)/documents/users/$(userId)) &&
+        get(/databases/$(database)/documents/users/$(userId)).data.accountType == 'Admin';
+    }
+    
+    // Helper function to safely check if user is admin (with error handling)
+    function isAdminSafe(userId) {
+      let userDoc = get(/databases/$(database)/documents/users/$(userId));
+      return userDoc != null && userDoc.data.accountType == 'Admin';
+    }
+    
+    // Default deny all other collections
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Replace this with your actual Google Web Client ID from Google Cloud Console -->
+    <string name="default_web_client_id" translatable="false">373367424361-ktnnd587k33r9fk3h4p4o45l5iiil58e.apps.googleusercontent.com</string>
+</resources>

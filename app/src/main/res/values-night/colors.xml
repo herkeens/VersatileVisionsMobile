@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FFFFFFFF</color>
+    <color name="white">#FF121212</color>
+    
+    <!-- Primary Colors -->
+    <color name="blue_primary">#259df9</color>
+    <color name="green_primary">#3ad917</color>
+    
+    <!-- Gradient Colors -->
+    <color name="blue_gradient_start">#259df9</color>
+    <color name="blue_gradient_end">#1976D2</color>
+    
+    <!-- Text Colors -->
+    <color name="gray_text">#B3FFFFFF</color>
+    <color name="gray_divider">#333333</color>
+    
+    <!-- Background Colors -->
+    <color name="light_gray_background">#FF121212</color>
+    <color name="light_blue_background">#FF1E1E1E</color>
+    <color name="card_background">#FF1E1E1E</color>
+    
+    <!-- Status Colors -->
+    <color name="success_green">#4CAF50</color>
+    <color name="error_red">#F44336</color>
+    <color name="warning_orange">#FF9800</color>
+</resources>

@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">মডেলিং এজেন্সি</string>
+    
+    <!-- Auth -->
+    <string name="login">লগইন</string>
+    <string name="signup">নিবন্ধন</string>
+    <string name="email">ইমেইল</string>
+    <string name="password">পাসওয়ার্ড</string>
+    <string name="confirm_password">পাসওয়ার্ড নিশ্চিত করুন</string>
+    <string name="remember_me">আমাকে মনে রাখুন</string>
+    <string name="forgot_password">পাসওয়ার্ড ভুলে গেছেন?</string>
+    <string name="welcome_back">আবারো স্বাগতম!</string>
+    <string name="sign_in_with_fingerprint">ফিঙ্গারপ্রিন্ট দিয়ে সাইন ইন করুন</string>
+    
+    <!-- Navigation -->
+    <string name="home">হোম</string>
+    <string name="castings">কাস্টিং</string>
+    <string name="training">প্রশিক্ষণ</string>
+    <string name="messages">বার্তা</string>
+    <string name="profile">প্রোফাইল</string>
+    
+    <!-- Dashboard -->
+    <string name="ready_to_book">আপনার পরবর্তী কাজ বুক করতে প্রস্তুত?</string>
+    <string name="discover_modeling_opportunities">অসাধারণ মডেলিং সুযোগ আবিষ্কার করুন</string>
+    <string name="nearby_castings">কাছাকাছি কাস্টিং</string>
+    <string name="discover_opportunities">আপনার আশেপাশের আশ্চর্যজনক সুযোগগুলি আবিষ্কার করুন</string>
+    <string name="view_all">সব দেখুন</string>
+    <string name="find_castings">কাস্টিং খুঁজুন</string>
+    <string name="update_portfolio">পোর্টফোলিও</string>
+    <string name="contact_admin">অ্যাডমিনের সাথে যোগাযোগ</string>
+    <string name="admin">অ্যাডমিন</string>
+    
+    <!-- Castings -->
+    <string name="search_castings">কাস্টিং খুঁজুন…</string>
+    <string name="apply_now">এখনই আবেদন করুন</string>
+    <string name="application_submitted">আবেদন জমা দেওয়া হয়েছে</string>
+    <string name="application_submitted_successfully">আপনার আবেদন সফলভাবে জমা দেওয়া হয়েছে!</string>
+    <string name="failed_to_submit_application">আবেদন জমা দেওয়া ব্যর্থ</string>
+    <string name="active">সক্রিয়</string>
+    <string name="paused">বিরতি</string>
+    <string name="completed">সম্পন্ন</string>
+    <string name="cancelled">বাতিল</string>
+    
+    <!-- Training -->
+    <string name="all_trainings">সব প্রশিক্ষণ</string>
+    <string name="search_trainings">প্রশিক্ষণ খুঁজুন…</string>
+    <string name="enroll_now">এখনই নিবন্ধন করুন</string>
+    
+    <!-- Portfolio -->
+    <string name="my_portfolio">আমার পোর্টফোলিও</string>
+    <string name="add_photo">ছবি যোগ করুন</string>
+    <string name="edit_profile_details">প্রোফাইল বিবরণ সম্পাদনা করুন</string>
+    <string name="height">উচ্চতা</string>
+    <string name="chest">বুক</string>
+    <string name="bust">বাস্ট</string>
+    <string name="cup">কাপ</string>
+    <string name="waist">কোমর</string>
+    <string name="hips">হিপ</string>
+    <string name="collar">কলার</string>
+    <string name="suit">স্যুট</string>
+    <string name="shoe">জুতা</string>
+    <string name="hair_color">চুলের রঙ</string>
+    <string name="eye_color">চোখের রঙ</string>
+    <string name="instagram">ইনস্টাগ্রাম</string>
+    
+    <!-- Messages -->
+    <string name="chat_with_admin">অ্যাডমিনের সাথে চ্যাট করুন</string>
+    <string name="type_message">একটি বার্তা টাইপ করুন…</string>
+    <string name="send">পাঠান</string>
+    <string name="no_conversations">এখনো কোন কথোপকথন নেই</string>
+    <string name="start_new_conversation">একটি নতুন কথোপকথন শুরু করুন</string>
+    
+    <!-- Settings -->
+    <string name="settings">সেটিংস</string>
+    <string name="notification_settings">বিজ্ঞপ্তি সেটিংস</string>
+    <string name="push_notifications">পুশ বিজ্ঞপ্তি</string>
+    <string name="receive_push_notifications">পুশ বিজ্ঞপ্তি গ্রহণ করুন</string>
+    <string name="dark_mode">ডার্ক মোড</string>
+    <string name="logout">লগআউট</string>
+    <string name="save_profile">প্রোফাইল সংরক্ষণ করুন</string>
+    
+    <!-- Admin -->
+    <string name="admin_dashboard">অ্যাডমিন ড্যাশবোর্ড</string>
+    <string name="active_castings">সক্রিয় কাস্টিং</string>
+    <string name="trainings">প্রশিক্ষণ</string>
+    <string name="applications">আবেদন</string>
+    <string name="enrolled">নথিভুক্ত</string>
+    <string name="manage_castings">কাস্টিং পরিচালনা করুন</string>
+    <string name="manage_trainings">প্রশিক্ষণ পরিচালনা করুন</string>
+    <string name="add_casting">কাস্টিং যোগ করুন</string>
+    <string name="edit_casting">কাস্টিং সম্পাদনা করুন</string>
+    <string name="delete_casting">কাস্টিং মুছুন</string>
+    <string name="add_training">প্রশিক্ষণ যোগ করুন</string>
+    <string name="edit_training">প্রশিক্ষণ সম্পাদনা করুন</string>
+    <string name="delete_training">প্রশিক্ষণ মুছুন</string>
+    
+    <!-- Notifications -->
+    <string name="new_casting_application">নতুন কাস্টিং আবেদন</string>
+    <string name="application_received">আপনি একটি নতুন কাস্টিং আবেদন পেয়েছেন</string>
+    <string name="new_training_enrollment">নতুন প্রশিক্ষণ নিবন্ধন</string>
+    <string name="enrollment_received">আপনি একটি নতুন প্রশিক্ষণ নিবন্ধন পেয়েছেন</string>
+    <string name="new_message">নতুন বার্তা</string>
+    <string name="message_received">আপনি একটি নতুন বার্তা পেয়েছেন</string>
+    <string name="casting_approved">কাস্টিং অনুমোদিত</string>
+    <string name="your_application_approved">আপনার কাস্টিং আবেদন অনুমোদিত হয়েছে!</string>
+    <string name="casting_rejected">কাস্টিং প্রত্যাখ্যান</string>
+    <string name="your_application_rejected">আপনার কাস্টিং আবেদন প্রত্যাখ্যান হয়েছে</string>
+    
+    <!-- Common -->
+    <string name="ok">ঠিক আছে</string>
+    <string name="cancel">বাতিল</string>
+    <string name="save">সংরক্ষণ</string>
+    <string name="delete">মুছুন</string>
+    <string name="edit">সম্পাদনা</string>
+    <string name="update">আপডেট</string>
+    <string name="loading">লোড হচ্ছে…</string>
+    <string name="error">ত্রুটি</string>
+    <string name="success">স aangুল্য</string>
+    <string name="retry">পুনরায় চেষ্টা</string>
+    <string name="back">ফিরে যান</string>
+    <string name="next">পরবর্তী</string>
+    <string name="previous">পূর্ববর্তী</string>
+    <string name="close">বন্ধ</string>
+    
+    <!-- Language Selection -->
+    <string name="select_language">ভাষা নির্বাচন করুন</string>
+    <string name="language_english">English</string>
+    <string name="language_bengali">বাংলা</string>
+    <string name="language_hindi">हिन्दी</string>
+    <string name="language_changed">ভাষা পরিবর্তন করা হয়েছে। অ্যাপ রিস্টার্ট হচ্ছে...</string>
+</resources>

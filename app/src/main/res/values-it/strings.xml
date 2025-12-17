@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Modeling Agency</string>
+    
+    <!-- Auth -->
+    <string name="login">Login</string>
+    <string name="signup">Sign Up</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="remember_me">Remember Me</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="welcome_back">Welcome Back!</string>
+    <string name="sign_in_with_fingerprint">Sign in with Fingerprint</string>
+    
+    <!-- Navigation -->
+    <string name="home">Home</string>
+    <string name="castings">Castings</string>
+    <string name="training">Training</string>
+    <string name="messages">Messages</string>
+    <string name="profile">Profile</string>
+    
+    <!-- Dashboard -->
+    <string name="ready_to_book">Pronto a prenotare il tuo prossimo lavoro?</string>
+    <string name="discover_modeling_opportunities">Scopri incredibili opportunità di modellismo</string>
+    <string name="nearby_castings">Casting vicini</string>
+    <string name="discover_opportunities">Scopri incredibili opportunità vicino a te</string>
+    <string name="view_all">Vedi tutto</string>
+    <string name="find_castings">Trova casting</string>
+    <string name="update_portfolio">Portfolio</string>
+    <string name="contact_admin">Contatta amministratore</string>
+    <string name="admin">Amministratore</string>
+    
+    <!-- Castings -->
+    <string name="search_castings">Search castings…</string>
+    <string name="apply_now">Apply Now</string>
+    <string name="application_submitted">Application Submitted</string>
+    <string name="application_submitted_successfully">Your application has been submitted successfully!</string>
+    <string name="failed_to_submit_application">Failed to submit application</string>
+    <string name="active">Active</string>
+    <string name="paused">Paused</string>
+    <string name="completed">Completed</string>
+    <string name="cancelled">Cancelled</string>
+    
+    <!-- Training -->
+    <string name="all_trainings">All Trainings</string>
+    <string name="search_trainings">Search trainings…</string>
+    <string name="enroll_now">Enroll Now</string>
+    
+    <!-- Portfolio -->
+    <string name="my_portfolio">My Portfolio</string>
+    <string name="add_photo">Add Photo</string>
+    <string name="edit_profile_details">Edit Profile Details</string>
+    <string name="height">Height</string>
+    <string name="chest">Chest</string>
+    <string name="bust">Bust</string>
+    <string name="cup">Cup</string>
+    <string name="waist">Waist</string>
+    <string name="hips">Hips</string>
+    <string name="collar">Collar</string>
+    <string name="suit">Suit</string>
+    <string name="shoe">Shoe</string>
+    <string name="hair_color">Hair Color</string>
+    <string name="eye_color">Eye Color</string>
+    <string name="instagram">Instagram</string>
+    
+    <!-- Messages -->
+    <string name="chat_with_admin">Chat with Admin</string>
+    <string name="type_message">Type a message…</string>
+    <string name="send">Send</string>
+    <string name="no_conversations">No conversations yet</string>
+    <string name="start_new_conversation">Start a new conversation</string>
+    
+    <!-- Settings -->
+    <string name="settings">Settings</string>
+    <string name="notification_settings">Notification Settings</string>
+    <string name="push_notifications">Push Notifications</string>
+    <string name="receive_push_notifications">Receive push notifications</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="logout">Logout</string>
+    <string name="save_profile">Save Profile</string>
+    
+    <!-- Admin -->
+    <string name="admin_dashboard">Dashboard amministratore</string>
+    <string name="active_castings">Casting attivi</string>
+    <string name="trainings">Formazione</string>
+    <string name="applications">Applicazioni</string>
+    <string name="enrolled">Iscritti</string>
+    <string name="manage_castings">Manage Castings</string>
+    <string name="manage_trainings">Manage Trainings</string>
+    <string name="add_casting">Add Casting</string>
+    <string name="edit_casting">Edit Casting</string>
+    <string name="delete_casting">Delete Casting</string>
+    <string name="add_training">Add Training</string>
+    <string name="edit_training">Edit Training</string>
+    <string name="delete_training">Delete Training</string>
+    
+    <!-- Notifications -->
+    <string name="new_casting_application">New Casting Application</string>
+    <string name="application_received">You have received a new casting application</string>
+    <string name="new_training_enrollment">New Training Enrollment</string>
+    <string name="enrollment_received">You have received a new training enrollment</string>
+    <string name="new_message">New Message</string>
+    <string name="message_received">You have received a new message</string>
+    <string name="casting_approved">Casting Approved</string>
+    <string name="your_application_approved">Your casting application has been approved!</string>
+    <string name="casting_rejected">Casting Rejected</string>
+    <string name="your_application_rejected">Your casting application has been rejected</string>
+    
+    <!-- Common -->
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="update">Update</string>
+    <string name="loading">Loading…</string>
+    <string name="error">Error</string>
+    <string name="success">Success</string>
+    <string name="retry">Retry</string>
+    <string name="back">Back</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="close">Close</string>
+    
+    <!-- Language Selection -->
+    <string name="select_language">Select Language</string>
+    <string name="language_english">English</string>
+    <string name="language_bengali">বাংলা</string>
+    <string name="language_hindi">हिन्दी</string>
+</resources>

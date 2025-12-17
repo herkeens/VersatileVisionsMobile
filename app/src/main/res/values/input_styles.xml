@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Text Input Layout Styles -->
+    <style name="InputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">@dimen/button_corner_radius</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/button_corner_radius</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/button_corner_radius</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/button_corner_radius</item>
+        <item name="boxStrokeColor">@color/border_medium</item>
+        <item name="boxStrokeWidth">@dimen/border_width_medium</item>
+        <item name="boxBackgroundColor">@color/surface_primary</item>
+        <item name="hintTextColor">@color/text_tertiary</item>
+        <item name="android:textColorHint">@color/text_tertiary</item>
+        <item name="errorTextColor">@color/error_red</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginBottom">@dimen/margin_md</item>
+    </style>
+    
+    <style name="InputLayout.Filled" parent="Widget.Material3.TextInputLayout.FilledBox">
+        <item name="boxCornerRadiusTopStart">@dimen/button_corner_radius</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/button_corner_radius</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/button_corner_radius</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/button_corner_radius</item>
+        <item name="boxBackgroundColor">@color/surface_secondary</item>
+        <item name="boxStrokeColor">@color/border_light</item>
+        <item name="boxStrokeWidth">@dimen/border_width_thin</item>
+        <item name="hintTextColor">@color/text_tertiary</item>
+        <item name="android:textColorHint">@color/text_tertiary</item>
+        <item name="errorTextColor">@color/error_red</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginBottom">@dimen/margin_md</item>
+    </style>
+    
+    <style name="InputLayout.Error" parent="InputLayout">
+        <item name="boxStrokeColor">@color/error_red</item>
+        <item name="boxStrokeWidth">@dimen/border_width_medium</item>
+    </style>
+    
+    <style name="InputLayout.Success" parent="InputLayout">
+        <item name="boxStrokeColor">@color/success_green</item>
+        <item name="boxStrokeWidth">@dimen/border_width_medium</item>
+    </style>
+    
+    <!-- Text Input Styles -->
+    <style name="TextInput" parent="Widget.Material3.TextInputEditText.OutlinedBox">
+        <item name="android:textSize">@dimen/text_size_body_medium</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textColorHint">@color/text_tertiary</item>
+        <item name="android:fontFamily">@string/font_family_primary</item>
+        <item name="android:minHeight">@dimen/input_height_md</item>
+        <item name="android:paddingStart">@dimen/padding_md</item>
+        <item name="android:paddingEnd">@dimen/padding_md</item>
+        <item name="android:paddingTop">@dimen/padding_md</item>
+        <item name="android:paddingBottom">@dimen/padding_md</item>
+        <item name="android:background">@android:color/transparent</item>
+    </style>
+    
+    <style name="TextInput.Large" parent="TextInput">
+        <item name="android:textSize">@dimen/text_size_body_large</item>
+        <item name="android:minHeight">@dimen/input_height_lg</item>
+        <item name="android:paddingStart">@dimen/padding_lg</item>
+        <item name="android:paddingEnd">@dimen/padding_lg</item>
+        <item name="android:paddingTop">@dimen/padding_lg</item>
+        <item name="android:paddingBottom">@dimen/padding_lg</item>
+    </style>
+    
+    <style name="TextInput.Small" parent="TextInput">
+        <item name="android:textSize">@dimen/text_size_body_small</item>
+        <item name="android:minHeight">@dimen/input_height_sm</item>
+        <item name="android:paddingStart">@dimen/padding_sm</item>
+        <item name="android:paddingEnd">@dimen/padding_sm</item>
+        <item name="android:paddingTop">@dimen/padding_sm</item>
+        <item name="android:paddingBottom">@dimen/padding_sm</item>
+    </style>
+    
+    <!-- Search Input -->
+    <style name="SearchInput" parent="InputLayout.Filled">
+        <item name="boxBackgroundColor">@color/surface_tertiary</item>
+        <item name="android:layout_marginBottom">@dimen/margin_sm</item>
+    </style>
+    
+    <!-- Password Input -->
+    <style name="PasswordInput" parent="InputLayout">
+        <item name="endIconMode">password_toggle</item>
+        <item name="endIconTint">@color/text_secondary</item>
+    </style>
+    
+    <!-- Multi-line Input -->
+    <style name="MultiLineInput" parent="InputLayout">
+        <item name="android:minLines">3</item>
+        <item name="android:maxLines">5</item>
+        <item name="android:gravity">top</item>
+        <item name="android:scrollbars">vertical</item>
+    </style>
+    
+    <!-- Number Input -->
+    <style name="NumberInput" parent="TextInput">
+        <item name="android:inputType">number</item>
+        <item name="android:digits">0123456789.</item>
+    </style>
+    
+    <!-- Phone Input -->
+    <style name="PhoneInput" parent="TextInput">
+        <item name="android:inputType">phone</item>
+        <item name="android:digits">0123456789+()-</item>
+    </style>
+    
+    <!-- Email Input -->
+    <style name="EmailInput" parent="TextInput">
+        <item name="android:inputType">textEmailAddress</item>
+    </style>
+    
+    <!-- URL Input -->
+    <style name="UrlInput" parent="TextInput">
+        <item name="android:inputType">textUri</item>
+    </style>
+    
+    <!-- Date Input -->
+    <style name="DateInput" parent="TextInput">
+        <item name="android:inputType">date</item>
+        <item name="android:focusable">false</item>
+        <item name="android:clickable">true</item>
+    </style>
+    
+    <!-- Time Input -->
+    <style name="TimeInput" parent="TextInput">
+        <item name="android:inputType">time</item>
+        <item name="android:focusable">false</item>
+        <item name="android:clickable">true</item>
+    </style>
+    
+    <!-- Currency Input -->
+    <style name="CurrencyInput" parent="NumberInput">
+        <item name="android:digits">0123456789.</item>
+        <item name="android:inputType">numberDecimal</item>
+    </style>
+    
+    <!-- Disabled Input -->
+    <style name="InputLayout.Disabled" parent="InputLayout">
+        <item name="boxBackgroundColor">@color/neutral_100</item>
+        <item name="boxStrokeColor">@color/neutral_300</item>
+        <item name="hintTextColor">@color/text_disabled</item>
+    </style>
+    
+    <style name="TextInput.Disabled" parent="TextInput">
+        <item name="android:textColor">@color/text_disabled</item>
+        <item name="android:textColorHint">@color/text_disabled</item>
+    </style>
+    
+    <!-- Input Group Styles -->
+    <style name="InputGroup">
+        <item name="android:layout_marginBottom">@dimen/margin_lg</item>
+    </style>
+    
+    <style name="InputGroup.Inline">
+        <item name="android:orientation">horizontal</item>
+        <item name="android:layout_marginBottom">@dimen/margin_md</item>
+    </style>
+    
+    <!-- Input Label Styles -->
+    <style name="InputLabel" parent="TextAppearance.Label.Medium">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:layout_marginBottom">@dimen/margin_xs</item>
+    </style>
+    
+    <style name="InputLabel.Required" parent="InputLabel">
+        <item name="android:textColor">@color/error_red</item>
+    </style>
+    
+    <!-- Input Helper Text -->
+    <style name="InputHelper" parent="TextAppearance.Body.Small">
+        <item name="android:textColor">@color/text_tertiary</item>
+        <item name="android:layout_marginTop">@dimen/margin_xs</item>
+    </style>
+    
+    <style name="InputHelper.Error" parent="InputHelper">
+        <item name="android:textColor">@color/error_red</item>
+    </style>
+    
+    <style name="InputHelper.Success" parent="InputHelper">
+        <item name="android:textColor">@color/success_green</item>
+    </style>
+</resources>

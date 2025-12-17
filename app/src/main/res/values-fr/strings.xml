@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Agence de Mannequins</string>
+    
+    <!-- Auth -->
+    <string name="login">Connexion</string>
+    <string name="signup">S\'inscrire</string>
+    <string name="email">E-mail</string>
+    <string name="password">Mot de passe</string>
+    <string name="confirm_password">Confirmer le mot de passe</string>
+    <string name="remember_me">Se souvenir de moi</string>
+    <string name="forgot_password">Mot de passe oublié?</string>
+    <string name="welcome_back">Bon retour!</string>
+    <string name="sign_in_with_fingerprint">Se connecter avec l\'empreinte digitale</string>
+    
+    <!-- Navigation -->
+    <string name="home">Accueil</string>
+    <string name="castings">Castings</string>
+    <string name="training">Formation</string>
+    <string name="messages">Messages</string>
+    <string name="profile">Profil</string>
+    
+    <!-- Dashboard -->
+    <string name="ready_to_book">Prêt à réserver votre prochain concert?</string>
+    <string name="discover_modeling_opportunities">Découvrez d\'incroyables opportunités de mannequinat</string>
+    <string name="nearby_castings">Castings à proximité</string>
+    <string name="discover_opportunities">Découvrez des opportunités incroyables près de chez vous</string>
+    <string name="view_all">Voir tout</string>
+    <string name="find_castings">Trouver des castings</string>
+    <string name="update_portfolio">Portfolio</string>
+    <string name="contact_admin">Contacter l\'administrateur</string>
+    <string name="admin">Administrateur</string>
+    
+    <!-- Castings -->
+    <string name="search_castings">Rechercher des castings…</string>
+    <string name="apply_now">Postuler maintenant</string>
+    <string name="application_submitted">Candidature soumise</string>
+    <string name="application_submitted_successfully">Votre candidature a été soumise avec succès!</string>
+    <string name="failed_to_submit_application">Échec de la soumission de la candidature</string>
+    <string name="active">Actif</string>
+    <string name="paused">En pause</string>
+    <string name="completed">Terminé</string>
+    <string name="cancelled">Annulé</string>
+    
+    <!-- Training -->
+    <string name="all_trainings">Toutes les formations</string>
+    <string name="search_trainings">Rechercher des formations…</string>
+    <string name="enroll_now">S\'inscrire maintenant</string>
+    
+    <!-- Portfolio -->
+    <string name="my_portfolio">Mon Portfolio</string>
+    <string name="add_photo">Ajouter une photo</string>
+    <string name="edit_profile_details">Modifier les détails du profil</string>
+    <string name="height">Taille</string>
+    <string name="chest">Poitrine</string>
+    <string name="bust">Tour de poitrine</string>
+    <string name="cup">Bonnet</string>
+    <string name="waist">Taille</string>
+    <string name="hips">Hanches</string>
+    <string name="collar">Col</string>
+    <string name="suit">Veste</string>
+    <string name="shoe">Chaussure</string>
+    <string name="hair_color">Couleur des cheveux</string>
+    <string name="eye_color">Couleur des yeux</string>
+    <string name="instagram">Instagram</string>
+    
+    <!-- Messages -->
+    <string name="chat_with_admin">Discuter avec l\'administrateur</string>
+    <string name="type_message">Tapez un message…</string>
+    <string name="send">Envoyer</string>
+    <string name="no_conversations">Aucune conversation pour le moment</string>
+    <string name="start_new_conversation">Démarrer une nouvelle conversation</string>
+    
+    <!-- Settings -->
+    <string name="settings">Paramètres</string>
+    <string name="notification_settings">Paramètres de notification</string>
+    <string name="push_notifications">Notifications push</string>
+    <string name="receive_push_notifications">Recevoir des notifications push</string>
+    <string name="dark_mode">Mode sombre</string>
+    <string name="logout">Déconnexion</string>
+    <string name="save_profile">Enregistrer le profil</string>
+    
+    <!-- Admin -->
+    <string name="admin_dashboard">Tableau de bord administrateur</string>
+    <string name="active_castings">Castings actifs</string>
+    <string name="trainings">Formations</string>
+    <string name="applications">Candidatures</string>
+    <string name="enrolled">Inscrits</string>
+    <string name="manage_castings">Gérer les castings</string>
+    <string name="manage_trainings">Gérer les formations</string>
+    <string name="add_casting">Ajouter un casting</string>
+    <string name="edit_casting">Modifier le casting</string>
+    <string name="delete_casting">Supprimer le casting</string>
+    <string name="add_training">Ajouter une formation</string>
+    <string name="edit_training">Modifier la formation</string>
+    <string name="delete_training">Supprimer la formation</string>
+    
+    <!-- Notifications -->
+    <string name="new_casting_application">Nouvelle candidature au casting</string>
+    <string name="application_received">Vous avez reçu une nouvelle candidature au casting</string>
+    <string name="new_training_enrollment">Nouvelle inscription à la formation</string>
+    <string name="enrollment_received">Vous avez reçu une nouvelle inscription à la formation</string>
+    <string name="new_message">Nouveau message</string>
+    <string name="message_received">Vous avez reçu un nouveau message</string>
+    <string name="casting_approved">Casting approuvé</string>
+    <string name="your_application_approved">Votre candidature au casting a été approuvée!</string>
+    <string name="casting_rejected">Casting rejeté</string>
+    <string name="your_application_rejected">Votre candidature au casting a été rejetée</string>
+    
+    <!-- Common -->
+    <string name="ok">OK</string>
+    <string name="cancel">Annuler</string>
+    <string name="save">Enregistrer</string>
+    <string name="delete">Supprimer</string>
+    <string name="edit">Modifier</string>
+    <string name="update">Mettre à jour</string>
+    <string name="loading">Chargement…</string>
+    <string name="error">Erreur</string>
+    <string name="success">Succès</string>
+    <string name="retry">Réessayer</string>
+    <string name="back">Retour</string>
+    <string name="next">Suivant</string>
+    <string name="previous">Précédent</string>
+    <string name="close">Fermer</string>
+    
+    <!-- Language Selection -->
+    <string name="select_language">Sélectionner la langue</string>
+    <string name="language_english">English</string>
+    <string name="language_bengali">বাংলা</string>
+    <string name="language_hindi">हिन्दी</string>
+</resources>

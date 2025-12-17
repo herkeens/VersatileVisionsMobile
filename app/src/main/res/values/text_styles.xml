@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Display Styles -->
+    <style name="TextAppearance.Display.Large" parent="TextAppearance.Material3.DisplayLarge">
+        <item name="android:textSize">@dimen/text_size_display_large</item>
+        <item name="android:lineSpacingExtra">@dimen/line_height_display_large</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">@string/font_family_display</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+    
+    <style name="TextAppearance.Display.Medium" parent="TextAppearance.Material3.DisplayMedium">
+        <item name="android:textSize">@dimen/text_size_display_medium</item>
+        <item name="android:lineSpacingExtra">@dimen/line_height_display_medium</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">@string/font_family_display</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+    
+    <style name="TextAppearance.Display.Small" parent="TextAppearance.Material3.DisplaySmall">
+        <item name="android:textSize">@dimen/text_size_display_small</item>
+        <item name="android:lineSpacingExtra">@dimen/line_height_display_small</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">@string/font_family_display</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+    
+    <!-- Headline Styles -->
+    <style name="TextAppearance.Headline.Large" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="android:textSize">@dimen/text_size_headline_large</item>
+        <item name="android:lineSpacingExtra">@dimen/line_height_headline_large</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">@string/font_family_secondary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    
+    <style name="TextAppearance.Headline.Medium" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:textSize">@dimen/text_size_headline_medium</item>
+        <item name="android:lineSpacingExtra">@dimen/line_height_headline_medium</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">@string/font_family_secondary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    
+    <style name="TextAppearance.Headline.Small" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:textSize">@dimen/text_size_headline_small</item>
+        <item name="android:lineSpacingExtra">@dimen/line_height_headline_small</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">@string/font_family_secondary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    
+    <!-- Title Styles -->
+    <style name="TextAppearance.Title.Large" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textSize">@dimen/text_size_title_large</item>
+        <item name="android:lineSpacingExtra">@dimen/line_height_title_large</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">@string/font_family_secondary</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+    
+    <style name="TextAppearance.Title.Medium" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textSize">@dimen/text_size_title_medium</item>
+        <item name="android:lineSpacingExtra">@dimen/line_height_title_medium</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">@string/font_family_secondary</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+    
+    <style name="TextAppearance.Title.Small" parent="TextAppearance.Material3.TitleSmall">
+        <item name="android:textSize">@dimen/text_size_title_small</item>
+        <item name="android:lineSpacingExtra">@dimen/line_height_title_small</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">@string/font_family_secondary</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+    
+    <!-- Body Styles -->
+    <style name="TextAppearance.Body.Large" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:textSize">@dimen/text_size_body_large</item>
+        <item name="android:lineSpacingExtra">@dimen/line_height_body_large</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">@string/font_family_primary</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+    
+    <style name="TextAppearance.Body.Medium" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">@dimen/text_size_body_medium</item>
+        <item name="android:lineSpacingExtra">@dimen/line_height_body_medium</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">@string/font_family_primary</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+    
+    <style name="TextAppearance.Body.Small" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textSize">@dimen/text_size_body_small</item>
+        <item name="android:lineSpacingExtra">@dimen/line_height_body_small</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:fontFamily">@string/font_family_primary</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+    
+    <!-- Label Styles -->
+    <style name="TextAppearance.Label.Large" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:textSize">@dimen/text_size_label_large</item>
+        <item name="android:lineSpacingExtra">@dimen/line_height_label_large</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">@string/font_family_secondary</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+    
+    <style name="TextAppearance.Label.Medium" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:textSize">@dimen/text_size_label_medium</item>
+        <item name="android:lineSpacingExtra">@dimen/line_height_label_medium</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:fontFamily">@string/font_family_secondary</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+    
+    <style name="TextAppearance.Label.Small" parent="TextAppearance.Material3.LabelSmall">
+        <item name="android:textSize">@dimen/text_size_label_small</item>
+        <item name="android:lineSpacingExtra">@dimen/line_height_label_small</item>
+        <item name="android:textColor">@color/text_tertiary</item>
+        <item name="android:fontFamily">@string/font_family_secondary</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+    
+    <!-- Custom App Styles -->
+    <style name="TextAppearance.App.Title" parent="TextAppearance.Headline.Medium">
+        <item name="android:textColor">@color/primary_blue</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    
+    <style name="TextAppearance.App.Subtitle" parent="TextAppearance.Body.Large">
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+    
+    <style name="TextAppearance.App.Caption" parent="TextAppearance.Body.Small">
+        <item name="android:textColor">@color/text_tertiary</item>
+    </style>
+    
+    <style name="TextAppearance.App.Error" parent="TextAppearance.Body.Small">
+        <item name="android:textColor">@color/error_red</item>
+    </style>
+    
+    <style name="TextAppearance.App.Success" parent="TextAppearance.Body.Small">
+        <item name="android:textColor">@color/success_green</item>
+    </style>
+    
+    <style name="TextAppearance.App.Warning" parent="TextAppearance.Body.Small">
+        <item name="android:textColor">@color/warning_yellow</item>
+    </style>
+    
+    <style name="TextAppearance.App.Link" parent="TextAppearance.Body.Medium">
+        <item name="android:textColor">@color/primary_blue</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+</resources>

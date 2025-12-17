@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Button Styles -->
+    <style name="Button.Primary" parent="Widget.Material3.Button">
+        <item name="android:layout_height">@dimen/button_height_md</item>
+        <item name="android:minHeight">@dimen/button_height_md</item>
+        <item name="android:backgroundTint">@color/primary_blue</item>
+        <item name="android:textColor">@color/text_on_primary</item>
+        <item name="android:textSize">@dimen/text_size_label_large</item>
+        <item name="android:fontFamily">@string/font_family_secondary</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:paddingHorizontal">@dimen/padding_xl</item>
+        <item name="cornerRadius">@dimen/button_corner_radius</item>
+        <item name="android:elevation">@dimen/elevation_2</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+    
+    <style name="Button.Primary.Large" parent="Button.Primary">
+        <item name="android:layout_height">@dimen/button_height_lg</item>
+        <item name="android:minHeight">@dimen/button_height_lg</item>
+        <item name="android:textSize">@dimen/text_size_body_large</item>
+        <item name="android:paddingHorizontal">@dimen/padding_xxl</item>
+    </style>
+    
+    <style name="Button.Primary.Small" parent="Button.Primary">
+        <item name="android:layout_height">@dimen/button_height_sm</item>
+        <item name="android:minHeight">@dimen/button_height_sm</item>
+        <item name="android:textSize">@dimen/text_size_body_small</item>
+        <item name="android:paddingHorizontal">@dimen/padding_md</item>
+    </style>
+    
+    <!-- Secondary Button Styles -->
+    <style name="Button.Secondary" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:layout_height">@dimen/button_height_md</item>
+        <item name="android:minHeight">@dimen/button_height_md</item>
+        <item name="android:backgroundTint">@android:color/transparent</item>
+        <item name="android:textColor">@color/primary_blue</item>
+        <item name="android:textSize">@dimen/text_size_label_large</item>
+        <item name="android:fontFamily">@string/font_family_secondary</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:paddingHorizontal">@dimen/padding_xl</item>
+        <item name="strokeColor">@color/primary_blue</item>
+        <item name="strokeWidth">@dimen/border_width_medium</item>
+        <item name="cornerRadius">@dimen/button_corner_radius</item>
+        <item name="android:elevation">@dimen/elevation_1</item>
+    </style>
+    
+    <style name="Button.Secondary.Large" parent="Button.Secondary">
+        <item name="android:layout_height">@dimen/button_height_lg</item>
+        <item name="android:minHeight">@dimen/button_height_lg</item>
+        <item name="android:textSize">@dimen/text_size_body_large</item>
+        <item name="android:paddingHorizontal">@dimen/padding_xxl</item>
+    </style>
+    
+    <style name="Button.Secondary.Small" parent="Button.Secondary">
+        <item name="android:layout_height">@dimen/button_height_sm</item>
+        <item name="android:minHeight">@dimen/button_height_sm</item>
+        <item name="android:textSize">@dimen/text_size_body_small</item>
+        <item name="android:paddingHorizontal">@dimen/padding_md</item>
+    </style>
+    
+    <!-- Text Button Styles -->
+    <style name="Button.Text" parent="Widget.Material3.Button.TextButton">
+        <item name="android:layout_height">@dimen/button_height_md</item>
+        <item name="android:minHeight">@dimen/button_height_md</item>
+        <item name="android:backgroundTint">@android:color/transparent</item>
+        <item name="android:textColor">@color/primary_blue</item>
+        <item name="android:textSize">@dimen/text_size_label_large</item>
+        <item name="android:fontFamily">@string/font_family_secondary</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:paddingHorizontal">@dimen/padding_md</item>
+        <item name="cornerRadius">@dimen/button_corner_radius</item>
+        <item name="android:elevation">@dimen/elevation_0</item>
+    </style>
+    
+    <style name="Button.Text.Large" parent="Button.Text">
+        <item name="android:layout_height">@dimen/button_height_lg</item>
+        <item name="android:minHeight">@dimen/button_height_lg</item>
+        <item name="android:textSize">@dimen/text_size_body_large</item>
+        <item name="android:paddingHorizontal">@dimen/padding_lg</item>
+    </style>
+    
+    <style name="Button.Text.Small" parent="Button.Text">
+        <item name="android:layout_height">@dimen/button_height_sm</item>
+        <item name="android:minHeight">@dimen/button_height_sm</item>
+        <item name="android:textSize">@dimen/text_size_body_small</item>
+        <item name="android:paddingHorizontal">@dimen/padding_sm</item>
+    </style>
+    
+    <!-- Floating Action Button Styles -->
+    <style name="Button.FAB" parent="Widget.Material3.FloatingActionButton.Primary">
+        <item name="android:layout_width">56dp</item>
+        <item name="android:layout_height">56dp</item>
+        <item name="backgroundTint">@color/primary_blue</item>
+        <item name="tint">@color/text_on_primary</item>
+        <item name="elevation">@dimen/elevation_6</item>
+        <item name="pressedTranslationZ">@dimen/elevation_8</item>
+    </style>
+    
+    <style name="Button.FAB.Large" parent="Button.FAB">
+        <item name="android:layout_width">64dp</item>
+        <item name="android:layout_height">64dp</item>
+        <item name="elevation">@dimen/elevation_8</item>
+    </style>
+    
+    <style name="Button.FAB.Small" parent="Button.FAB">
+        <item name="android:layout_width">48dp</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="elevation">@dimen/elevation_4</item>
+    </style>
+    
+    <!-- Icon Button Styles -->
+    <style name="Button.Icon" parent="Widget.Material3.Button.Icon">
+        <item name="android:layout_width">48dp</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:backgroundTint">@android:color/transparent</item>
+        <item name="iconTint">@color/text_secondary</item>
+        <item name="cornerRadius">24dp</item>
+        <item name="android:elevation">@dimen/elevation_0</item>
+    </style>
+    
+    <style name="Button.Icon.Primary" parent="Button.Icon">
+        <item name="android:backgroundTint">@color/primary_blue</item>
+        <item name="iconTint">@color/text_on_primary</item>
+        <item name="android:elevation">@dimen/elevation_2</item>
+    </style>
+    
+    <!-- Chip Button Styles -->
+    <style name="Button.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="android:layout_height">32dp</item>
+        <item name="android:minHeight">32dp</item>
+        <item name="chipBackgroundColor">@color/surface_secondary</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">@dimen/text_size_body_small</item>
+        <item name="chipCornerRadius">@dimen/chip_corner_radius</item>
+        <item name="chipStrokeColor">@color/border_light</item>
+        <item name="chipStrokeWidth">@dimen/border_width_thin</item>
+    </style>
+    
+    <style name="Button.Chip.Selected" parent="Button.Chip">
+        <item name="chipBackgroundColor">@color/primary_blue</item>
+        <item name="android:textColor">@color/text_on_primary</item>
+        <item name="chipStrokeColor">@color/primary_blue</item>
+    </style>
+    
+    <!-- Status Button Styles -->
+    <style name="Button.Success" parent="Button.Primary">
+        <item name="android:backgroundTint">@color/success_green</item>
+    </style>
+    
+    <style name="Button.Warning" parent="Button.Primary">
+        <item name="android:backgroundTint">@color/warning_yellow</item>
+    </style>
+    
+    <style name="Button.Error" parent="Button.Primary">
+        <item name="android:backgroundTint">@color/error_red</item>
+    </style>
+    
+    <style name="Button.Info" parent="Button.Primary">
+        <item name="android:backgroundTint">@color/info_blue</item>
+    </style>
+    
+    <!-- Disabled Button Styles -->
+    <style name="Button.Disabled" parent="Button.Primary">
+        <item name="android:backgroundTint">@color/neutral_300</item>
+        <item name="android:textColor">@color/text_disabled</item>
+        <item name="android:elevation">@dimen/elevation_0</item>
+    </style>
+</resources>

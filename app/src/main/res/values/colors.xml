@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Brand Colors -->
+    <color name="primary_blue">#2563EB</color>
+    <color name="primary_blue_dark">#1D4ED8</color>
+    <color name="primary_blue_light">#3B82F6</color>
+    
+    <!-- Secondary Colors -->
+    <color name="secondary_purple">#7C3AED</color>
+    <color name="secondary_purple_dark">#6D28D9</color>
+    <color name="secondary_purple_light">#8B5CF6</color>
+    
+    <!-- Accent Colors -->
+    <color name="accent_emerald">#10B981</color>
+    <color name="accent_orange">#F59E0B</color>
+    <color name="accent_rose">#F43F5E</color>
+    
+    <!-- Legacy Colors (for compatibility) -->
+    <color name="green_primary">#3ad917</color>
+    <color name="blue_primary">#259df9</color>
+    
+    <!-- Neutral Colors -->
+    <color name="neutral_50">#F8FAFC</color>
+    <color name="neutral_100">#F1F5F9</color>
+    <color name="neutral_200">#E2E8F0</color>
+    <color name="neutral_300">#CBD5E1</color>
+    <color name="neutral_400">#94A3B8</color>
+    <color name="neutral_500">#64748B</color>
+    <color name="neutral_600">#475569</color>
+    <color name="neutral_700">#334155</color>
+    <color name="neutral_800">#1E293B</color>
+    <color name="neutral_900">#0F172A</color>
+    
+    <!-- Status Colors -->
+    <color name="success_green">#22C55E</color>
+    <color name="warning_yellow">#F59E0B</color>
+    <color name="warning_orange">#F59E0B</color>
+    <color name="error_red">#EF4444</color>
+    <color name="info_blue">#3B82F6</color>
+    
+    <!-- Background Colors -->
+    <color name="background_primary">#FFFFFF</color>
+    <color name="background_secondary">#F8FAFC</color>
+    <color name="background_tertiary">#F1F5F9</color>
+    <color name="background_dark">#0F172A</color>
+    <color name="light_blue_background">#EAF4FF</color>
+    <color name="card_background">#FFFFFF</color>
+    
+    <!-- Surface Colors -->
+    <color name="surface_primary">#FFFFFF</color>
+    <color name="surface_secondary">#F8FAFC</color>
+    <color name="surface_tertiary">#F1F5F9</color>
+    <color name="surface_elevated">#FFFFFF</color>
+    <color name="surface_overlay">#1E293BCC</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="text_tertiary">#64748B</color>
+    <color name="text_disabled">#94A3B8</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_on_secondary">#FFFFFF</color>
+    <color name="text_on_surface">#0F172A</color>
+    <color name="text_on_background">#0F172A</color>
+    
+    <!-- Border Colors -->
+    <color name="border_light">#E2E8F0</color>
+    <color name="border_medium">#CBD5E1</color>
+    <color name="border_dark">#94A3B8</color>
+    
+    <!-- Gradient Colors -->
+    <color name="gradient_start">#2563EB</color>
+    <color name="gradient_end">#7C3AED</color>
+    <color name="blue_gradient_start">#2196F3</color>
+    <color name="blue_gradient_end">#1565C0</color>
+    
+    <!-- Additional Legacy Colors -->
+    <color name="purple_500">#7C3AED</color>
+    <color name="teal_200">#A7F3D0</color>
+    <color name="teal_700">#047857</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="gray_text">#6B7280</color>
+    <color name="gray_divider">#E5E7EB</color>
+    <color name="light_gray_background">#F3F4F6</color>
+</resources>

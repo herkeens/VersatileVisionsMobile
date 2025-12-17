@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Card Base Styles -->
+    <style name="Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">@dimen/card_corner_radius</item>
+        <item name="cardElevation">@dimen/elevation_2</item>
+        <item name="cardBackgroundColor">@color/surface_primary</item>
+        <item name="strokeWidth">0dp</item>
+        <item name="android:layout_margin">@dimen/margin_sm</item>
+    </style>
+    
+    <style name="Card.Elevated" parent="Card">
+        <item name="cardElevation">@dimen/elevation_4</item>
+    </style>
+    
+    <style name="Card.High" parent="Card">
+        <item name="cardElevation">@dimen/elevation_8</item>
+    </style>
+    
+    <style name="Card.Outlined" parent="Widget.Material3.CardView.Outlined">
+        <item name="cardCornerRadius">@dimen/card_corner_radius</item>
+        <item name="cardElevation">@dimen/elevation_0</item>
+        <item name="cardBackgroundColor">@color/surface_primary</item>
+        <item name="strokeWidth">@dimen/border_width_thin</item>
+        <item name="strokeColor">@color/border_light</item>
+        <item name="android:layout_margin">@dimen/margin_sm</item>
+    </style>
+    
+    <!-- Card Content Styles -->
+    <style name="Card.Content">
+        <item name="android:padding">@dimen/padding_lg</item>
+    </style>
+    
+    <style name="Card.Content.Large">
+        <item name="android:padding">@dimen/padding_xl</item>
+    </style>
+    
+    <style name="Card.Content.Small">
+        <item name="android:padding">@dimen/padding_md</item>
+    </style>
+    
+    <!-- Specific Card Types -->
+    <style name="Card.Profile" parent="Card">
+        <item name="cardElevation">@dimen/elevation_6</item>
+        <item name="android:layout_margin">@dimen/margin_lg</item>
+    </style>
+    
+    <style name="Card.Message" parent="Card">
+        <item name="cardElevation">@dimen/elevation_2</item>
+        <item name="android:layout_margin">@dimen/margin_xs</item>
+        <item name="cardCornerRadius">16dp</item>
+    </style>
+    
+    <style name="Card.Portfolio" parent="Card">
+        <item name="cardElevation">@dimen/elevation_4</item>
+        <item name="cardCornerRadius">12dp</item>
+    </style>
+    
+    <style name="Card.Casting" parent="Card">
+        <item name="cardElevation">@dimen/elevation_6</item>
+        <item name="android:layout_margin">@dimen/margin_md</item>
+    </style>
+    
+    <style name="Card.Training" parent="Card">
+        <item name="cardElevation">@dimen/elevation_4</item>
+        <item name="cardCornerRadius">8dp</item>
+    </style>
+    
+    <style name="Card.Dashboard" parent="Card">
+        <item name="cardElevation">@dimen/elevation_2</item>
+        <item name="android:layout_margin">@dimen/margin_xs</item>
+    </style>
+    
+    <!-- Card Header Styles -->
+    <style name="Card.Header">
+        <item name="android:paddingBottom">@dimen/padding_md</item>
+        <item name="android:paddingTop">@dimen/padding_md</item>
+        <item name="android:paddingStart">@dimen/padding_lg</item>
+        <item name="android:paddingEnd">@dimen/padding_lg</item>
+        <item name="android:background">@color/surface_secondary</item>
+    </style>
+    
+    <style name="Card.Header.Primary">
+        <item name="android:background">@color/primary_blue</item>
+        <item name="android:textColor">@color/text_on_primary</item>
+    </style>
+    
+    <!-- Card Action Styles -->
+    <style name="Card.Actions">
+        <item name="android:paddingTop">@dimen/padding_md</item>
+        <item name="android:paddingBottom">@dimen/padding_md</item>
+        <item name="android:paddingStart">@dimen/padding_lg</item>
+        <item name="android:paddingEnd">@dimen/padding_lg</item>
+        <item name="android:background">@color/surface_tertiary</item>
+    </style>
+    
+    <!-- Card Media Styles -->
+    <style name="Card.Media">
+        <item name="android:scaleType">centerCrop</item>
+        <item name="android:background">@color/neutral_200</item>
+    </style>
+    
+    <!-- Card Divider -->
+    <style name="Card.Divider">
+        <item name="android:layout_height">@dimen/divider_height</item>
+        <item name="android:background">@color/border_light</item>
+        <item name="android:layout_marginStart">@dimen/padding_lg</item>
+        <item name="android:layout_marginEnd">@dimen/padding_lg</item>
+    </style>
+</resources>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Toolbar Styles -->
+    <style name="Widget.App.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@color/surface_primary</item>
+        <item name="titleTextColor">@color/text_primary</item>
+        <item name="subtitleTextColor">@color/text_secondary</item>
+        <item name="android:elevation">@dimen/elevation_4</item>
+        <item name="android:minHeight">@dimen/app_bar_height</item>
+    </style>
+    
+    <style name="Widget.App.Toolbar.Primary" parent="Widget.App.Toolbar">
+        <item name="android:background">@color/primary_blue</item>
+        <item name="titleTextColor">@color/text_on_primary</item>
+        <item name="subtitleTextColor">@color/text_on_primary</item>
+    </style>
+    
+    <!-- Bottom Navigation Styles -->
+    <style name="Widget.App.BottomNavigation" parent="Widget.Material3.BottomNavigationView">
+        <item name="android:background">@color/surface_primary</item>
+        <item name="itemIconTint">@color/primary_blue</item>
+        <item name="itemTextColor">@color/text_secondary</item>
+        <item name="android:elevation">@dimen/elevation_8</item>
+        <item name="android:layout_height">@dimen/bottom_nav_height</item>
+    </style>
+    
+    
+    <!-- Progress Bar Styles -->
+    <style name="Widget.App.ProgressBar" parent="Widget.Material3.LinearProgressIndicator">
+        <item name="trackColor">@color/neutral_200</item>
+        <item name="indicatorColor">@color/primary_blue</item>
+        <item name="android:layout_height">4dp</item>
+    </style>
+    
+    <style name="Widget.App.ProgressBar.Circular" parent="Widget.Material3.CircularProgressIndicator">
+        <item name="trackColor">@color/neutral_200</item>
+        <item name="indicatorColor">@color/primary_blue</item>
+        <item name="android:layout_width">48dp</item>
+        <item name="android:layout_height">48dp</item>
+    </style>
+    
+    <!-- Switch Styles -->
+    <style name="Widget.App.Switch" parent="Widget.Material3.CompoundButton.Switch">
+        <item name="thumbTint">@color/text_on_primary</item>
+        <item name="trackTint">@color/primary_blue</item>
+        <item name="android:switchMinWidth">48dp</item>
+        <item name="android:switchPadding">@dimen/padding_sm</item>
+    </style>
+    
+    <!-- Checkbox Styles -->
+    <style name="Widget.App.Checkbox" parent="Widget.Material3.CompoundButton.CheckBox">
+        <item name="buttonTint">@color/primary_blue</item>
+        <item name="android:minWidth">48dp</item>
+        <item name="android:minHeight">48dp</item>
+    </style>
+    
+    <!-- Radio Button Styles -->
+    <style name="Widget.App.RadioButton" parent="Widget.Material3.CompoundButton.RadioButton">
+        <item name="buttonTint">@color/primary_blue</item>
+        <item name="android:minWidth">48dp</item>
+        <item name="android:minHeight">48dp</item>
+    </style>
+    
+    <!-- Slider Styles -->
+    <style name="Widget.App.Slider" parent="Widget.Material3.Slider">
+        <item name="thumbColor">@color/primary_blue</item>
+        <item name="trackColorActive">@color/primary_blue</item>
+        <item name="trackColorInactive">@color/neutral_300</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    
+    <!-- Tab Styles -->
+    <style name="Widget.App.Tab" parent="Widget.Material3.TabLayout">
+        <item name="tabIndicatorColor">@color/primary_blue</item>
+        <item name="tabTextColor">@color/text_secondary</item>
+        <item name="tabSelectedTextColor">@color/primary_blue</item>
+        <item name="tabRippleColor">@color/primary_blue</item>
+        <item name="tabMode">scrollable</item>
+        <item name="android:background">@color/surface_primary</item>
+        <item name="android:elevation">@dimen/elevation_2</item>
+    </style>
+    
+    
+    
+    
+    
+    
+</resources>

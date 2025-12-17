@@ -1,0 +1,35 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+  
+  <!-- Portfolio folder -->
+  <path
+      android:fillColor="@color/gray_text"
+      android:pathData="M20,30 L100,30 L100,90 L20,90 Z"/>
+  
+  <!-- Folder tab -->
+  <path
+      android:fillColor="@color/gray_text"
+      android:pathData="M20,30 L60,30 L60,40 L20,40 Z"/>
+  
+  <!-- Photo stack -->
+  <path
+      android:fillColor="@color/blue_primary"
+      android:pathData="M40,50 L80,50 L80,80 L40,80 Z"/>
+  
+  <path
+      android:fillColor="@color/green_primary"
+      android:pathData="M45,45 L85,45 L85,75 L45,75 Z"/>
+  
+  <!-- Camera icon -->
+  <path
+      android:fillColor="@color/white"
+      android:pathData="M60,52 A8,8 0 1,1 60,68 A8,8 0 1,1 60,52 Z"/>
+  
+  <path
+      android:fillColor="@color/black"
+      android:pathData="M60,56 A4,4 0 1,1 60,64 A4,4 0 1,1 60,56 Z"/>
+  
+</vector>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Shape Appearance Overlays -->
+    <style name="ShapeAppearanceOverlay.App.CornerSize50Percent" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+    
+    <style name="ShapeAppearanceOverlay.App.CornerSizeSmall" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/card_corner_radius_small</item>
+    </style>
+    
+    <style name="ShapeAppearanceOverlay.App.CornerSizeMedium" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/card_corner_radius</item>
+    </style>
+    
+    <style name="ShapeAppearanceOverlay.App.CornerSizeLarge" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/card_corner_radius_large</item>
+    </style>
+    
+    <style name="ShapeAppearanceOverlay.App.CornerSizeButton" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/button_corner_radius</item>
+    </style>
+    
+    <style name="ShapeAppearanceOverlay.App.CornerSizeButtonLarge" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/button_corner_radius_large</item>
+    </style>
+    
+    <style name="ShapeAppearanceOverlay.App.CornerSizeButtonSmall" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/button_corner_radius_small</item>
+    </style>
+    
+    <style name="ShapeAppearanceOverlay.App.CornerSizeInput" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/input_corner_radius</item>
+    </style>
+    
+    <style name="ShapeAppearanceOverlay.App.CornerSizeChip" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/chip_corner_radius</item>
+    </style>
+    
+    <style name="ShapeAppearanceOverlay.App.CornerSizeDialog" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/dialog_corner_radius</item>
+    </style>
+    
+</resources>
